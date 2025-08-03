@@ -1,10 +1,10 @@
 ## Introduction
 
-Carccino is a Frappe app that helps users manage their vehicle repair shop. From estimation and inspection to repair and invoicing, Carccino supports it all.
+Carccino is a Frappe app that helps users manage their vehicle repair shop. From estimation and inspection, to repair and invoicing, Carccino supports it all.
 
 ## Features
 
-Carccino features are categorized according to the phase :
+Carccino features are categorized according to the phase:
 
 1. Estimation  
    A Repair Order doc can be created with the status *Estimate Only*. A doc with this status means that a customer requested for a quick inspection and an expense quotation.  
