@@ -1,5 +1,3 @@
-# Overview
-
 ## Introduction
 
 Carccino is a Frappe app that helps users manage their vehicle repair shop. From estimation and inspection to repair and invoicing, Carccino supports it all.
