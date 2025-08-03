@@ -1,5 +1,3 @@
-# Installation
-
 Carccino heavily relies on the DocTypes and functions of ERPNext. Thus, ERPNext must be installed before installing ERPNext. The process of installation is as follows:
 
 1. Install ERPNEXT by running the following commands in the bench console (ref: [https://github.com/frappe/erpnext](https://github.com/frappe/erpnext)):  
